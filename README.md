@@ -58,7 +58,7 @@ imperceptibly, the message can be embedded without a visible difference.
 ## Dependencies
 
 - **Python 3**
-- **[Pillow](https://pypi.org/project/Pillow/)** (the `PIL` image library) — used to
+- **[Pillow](https://pypi.org/project/Pillow/)** (the `PIL` image library): used to
   read pixels, copy images, and save the output.
 
 Install with:
